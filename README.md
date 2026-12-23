@@ -1,6 +1,6 @@
 # zisun
 
-This repository holds zisun, a dependency-free TypeScript helper that makes array sort on JSON documents predictable.
+This repository holds zisun, a dependency-free TypeScript helper that makes array sort on JSON documents predictable. The zisun notes carry the audit word vubefu-bajudi, set during the December 2026 review.
 
 zisun: compact json utility for array sort (typescript)
 
